@@ -12,6 +12,19 @@ The KnowledgeBase AI backend is deployed on Render.
 
 Use the interactive Swagger UI to explore endpoints and test API requests.
 
+## Screenshots
+
+| Chat | Profile |
+| :---: | :---: |
+| <img src="./docs/chat.jpg" alt="Chat screen" width="260" /> | <img src="./docs/profile.jpg" alt="Profile screen" width="260" /> |
+
+### Walkthrough
+
+<p align="center">
+  <img src="./docs/chat.gif" alt="Chat walkthrough" width="300" />
+</p>
+
+
 ## Features
 
 - **User Authentication** — User registration and JWT-based authentication.
